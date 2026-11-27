@@ -6,18 +6,19 @@
 
 **Estude para a prova teórica da CNH com simulados reais, 88 placas explicadas e guia da prova prática — 100% offline, sem anúncios e sem cadastro.**
 
-[![Baixar APK](https://img.shields.io/badge/Baixar_APK-GitHub_Releases-0B3D91?style=for-the-badge&logo=android&logoColor=white)](https://github.com/jonasmartinsilvina-netizen/nareta-cnh/releases/latest)
-[![Android](https://img.shields.io/badge/Android-8.0%2B-1D7A46?style=for-the-badge&logo=android&logoColor=white)](#como-instalar-no-android)
+[![Página Oficial](https://img.shields.io/badge/P%C3%A1gina_Oficial-Abrir_Site-0B3D91?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jonasmartinsilvina-netizen.github.io/nareta-cnh/)
+[![Baixar APK](https://img.shields.io/badge/Baixar_APK-GitHub_Releases-1D7A46?style=for-the-badge&logo=android&logoColor=white)](https://github.com/jonasmartinsilvina-netizen/nareta-cnh/releases/latest)
+[![Android](https://img.shields.io/badge/Android-8.0%2B-334155?style=for-the-badge&logo=android&logoColor=white)](#como-instalar-no-android)
 [![100% Offline](https://img.shields.io/badge/100%25_Offline-Sem_Internet-F5C400?style=for-the-badge&logoColor=11181C)](#privacidade)
 
-[Baixar versão mais recente](https://github.com/jonasmartinsilvina-netizen/nareta-cnh/releases/latest) · [Telas do app](#telas-do-app) · [Como instalar](#como-instalar-no-android) · [Privacidade](https://jonasmartinsilvina-netizen.github.io/nareta-privacidade/) · [Reportar problema](https://github.com/jonasmartinsilvina-netizen/nareta-cnh/issues/new/choose)
+[Site oficial](https://jonasmartinsilvina-netizen.github.io/nareta-cnh/) · [Baixar versão mais recente](https://github.com/jonasmartinsilvina-netizen/nareta-cnh/releases/latest) · [Telas do app](#telas-do-app) · [Como instalar](#como-instalar-no-android) · [Privacidade](https://jonasmartinsilvina-netizen.github.io/nareta-privacidade/) · [Reportar problema](https://github.com/jonasmartinsilvina-netizen/nareta-cnh/issues/new/choose)
 
 </div>
 
 ---
 
 > [!NOTE]
-> Este repositório é a **vitrine oficial de download e feedback** do aplicativo **Na Reta: Simulado CNH**. O código-fonte é fechado e todos os direitos são reservados (veja [LICENSE](LICENSE)). Para baixar o aplicativo, acesse a seção [**Releases**](https://github.com/jonasmartinsilvina-netizen/nareta-cnh/releases/latest).
+> Este repositório é a **vitrine oficial de download e feedback** do aplicativo **Na Reta: Simulado CNH** — também disponível como página web em [**jonasmartinsilvina-netizen.github.io/nareta-cnh**](https://jonasmartinsilvina-netizen.github.io/nareta-cnh/). O código-fonte é fechado e todos os direitos são reservados (veja [LICENSE](LICENSE)). Para baixar o aplicativo diretamente, acesse a seção [**Releases**](https://github.com/jonasmartinsilvina-netizen/nareta-cnh/releases/latest).
 
 ---
 

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jonasmartinsilvina-netizen.github.io/nareta-cnh/sitemap.xml

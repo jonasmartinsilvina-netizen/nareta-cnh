@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Na Reta: Simulado CNH — App Android 100% Offline (Resolução Contran nº 1.020/2025)</title>
+  <meta name="description" content="Baixe o Na Reta: Simulado CNH para Android. 1.496 questões do Banco Nacional, 88 placas explicadas, animações da prova prática (baliza e ladeira) e lembretes locais. 100% offline, sem anúncios e sem cadastro." />
+  <meta name="keywords" content="simulado CNH, prova teórica CNH, app CNH offline, placas de trânsito, banco nacional de questões, resolução contran 1020, baliza prova prática, Na Reta CNH" />
+  <meta name="author" content="Jonas Martin Silvina" />
+  <meta name="theme-color" content="#0B3D91" />
+  <link rel="canonical" href="https://jonasmartinsilvina-netizen.github.io/nareta-cnh/" />
+
+  <!-- Open Graph / WhatsApp / Redes Sociais -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Na Reta: Simulado CNH" />
+  <meta property="og:title" content="Na Reta: Simulado CNH — 100% Offline para Android" />
+  <meta property="og:description" content="1.496 questões oficiais do Banco Nacional, 88 placas desenhadas e animações de baliza e ladeira. Sem anúncios, sem cadastro e sem internet." />
+  <meta property="og:url" content="https://jonasmartinsilvina-netizen.github.io/nareta-cnh/" />
+  <meta property="og:image" content="https://jonasmartinsilvina-netizen.github.io/nareta-cnh/imagens/01_simulado_cnh.jpg" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Na Reta: Simulado CNH — App Android 100% Offline" />
+  <meta name="twitter:description" content="Estude para a prova teórica e prática da CNH sem anúncios e sem internet. Baixe o APK oficial." />
+  <meta name="twitter:image" content="https://jonasmartinsilvina-netizen.github.io/nareta-cnh/imagens/01_simulado_cnh.jpg" />
+
+  <link rel="icon" type="image/png" href="imagens/icone_na_reta_512.png" />
+  <link rel="apple-touch-icon" href="imagens/icone_na_reta_512.png" />
+
+  <!-- Tipografia oficial do app: Barlow & Barlow Condensed -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Dados estruturados para Google (SoftwareApplication) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Na Reta: Simulado CNH",
+    "operatingSystem": "Android 8.0+",
+    "applicationCategory": "EducationalApplication",
+    "inLanguage": "pt-BR",
+    "softwareVersion": "0.4",
+    "fileSize": "2.2MB",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "BRL"
+    },
+    "description": "Aplicativo Android 100% offline para estudar para a prova teórica e prática da CNH com 1.496 questões do Banco Nacional, 88 placas explicadas e animações interativas.",
+    "url": "https://jonasmartinsilvina-netizen.github.io/nareta-cnh/",
+    "downloadUrl": "https://github.com/jonasmartinsilvina-netizen/nareta-cnh/releases/latest",
+    "screenshot": [
+      "https://jonasmartinsilvina-netizen.github.io/nareta-cnh/imagens/01_simulado_cnh.jpg",
+      "https://jonasmartinsilvina-netizen.github.io/nareta-cnh/imagens/02_questao_explicacao.jpg",
+      "https://jonasmartinsilvina-netizen.github.io/nareta-cnh/imagens/03_placas_transito.jpg",
+      "https://jonasmartinsilvina-netizen.github.io/nareta-cnh/imagens/04_como_funciona.jpg",
+      "https://jonasmartinsilvina-netizen.github.io/nareta-cnh/imagens/05_prova_pratica.jpg",
+      "https://jonasmartinsilvina-netizen.github.io/nareta-cnh/imagens/06_evolucao.jpg"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Navegação superior -->
+  <header class="topo">
+    <div class="container topo-inner">
+      <a href="#inicio" class="marca" aria-label="Na Reta: Simulado CNH — Início">
+        <span class="losango-marca" aria-hidden="true"></span>
+        <span class="nome-marca">NA RETA</span>
+      </a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#telas">Telas</a>
+        <a href="#recursos">Recursos</a>
+        <a href="#instalar">Como instalar</a>
+        <a href="#privacidade">Privacidade</a>
+      </nav>
+      <a id="nav-download-btn" class="btn-topo" href="https://github.com/jonasmartinsilvina-netizen/nareta-cnh/releases/download/v0.4/NaReta-v0.4.apk">
+        Baixar APK
+      </a>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- Hero azul placa -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-texto">
+          <div class="hero-app-id">
+            <img src="imagens/icone_na_reta_512.png" alt="Ícone do app Na Reta" width="52" height="52" class="hero-icone" />
+            <div>
+              <p class="hero-kicker">APLICATIVO ANDROID · 100% OFFLINE</p>
+              <p class="hero-sub-id">Atualizado pela Resolução Contran nº 1.020/2025</p>
+            </div>
+          </div>
+
+          <h1>Simulado CNH do jeito da prova — sem anúncios e sem internet.</h1>
+
+          <p class="hero-lead">
+            Estude com as <strong>1.496 questões do Banco Nacional</strong>, domine as
+            <strong>88 placas de trânsito</strong> e entenda baliza e saída em ladeira com
+            animações passo a passo. Tudo salvo apenas no seu celular.
+          </p>
+
+          <div class="hero-acoes">
+            <a id="hero-download-btn" class="btn-primario" href="https://github.com/jonasmartinsilvina-netizen/nareta-cnh/releases/download/v0.4/NaReta-v0.4.apk">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              <span>Baixar APK oficial (<span id="versao-label">v0.4</span> · <span id="tamanho-label">2,2 MB</span>)</span>
+            </a>
+            <a class="btn-secundario" href="https://github.com/jonasmartinsilvina-netizen/nareta-cnh/releases" target="_blank" rel="noopener">
+              Ver todas as versões
+            </a>
+          </div>
+
+          <ul class="hero-selos">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Android 8.0 ou superior
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Não pede permissão de Internet
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Gratuito · Sem cadastro
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-vitrine">
+          <button type="button" class="hero-shot-btn" data-index="0" aria-label="Ampliar tela inicial do aplicativo Na Reta">
+            <img src="imagens/01_simulado_cnh.jpg" alt="Tela inicial do aplicativo Na Reta: Simulado CNH" width="540" height="960" />
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Faixa de números reais -->
+    <section class="faixa-numeros" aria-label="Resumo em números">
+      <div class="container numeros-grid">
+        <div class="numero-item">
+          <span class="numero-valor">1.496</span>
+          <span class="numero-legenda">questões do Banco Nacional</span>
+        </div>
+        <div class="numero-item">
+          <span class="numero-valor">88</span>
+          <span class="numero-legenda">placas desenhadas + 22 cenas</span>
+        </div>
+        <div class="numero-item">
+          <span class="numero-valor">30 / 20</span>
+          <span class="numero-legenda">questões / acertos da nova regra</span>
+        </div>
+        <div class="numero-item">
+          <span class="numero-valor">0 KB</span>
+          <span class="numero-legenda">de dados enviados para fora</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeria das 6 telas escolhidas -->
+    <section id="telas" class="secao">
+      <div class="container">
+        <div class="cabecalho-secao">
+          <p class="rotulo-secao">POR DENTRO DO APP</p>
+          <h2>Veja como é estudar no Na Reta</h2>
+          <p class="apoio-secao">Toque em qualquer tela para ampliar. Interface limpa, direta ao ponto e feita para ler sem cansar a vista.</p>
+        </div>
+
+        <div class="galeria-telas" role="list">
+          <figure class="tela-card" role="listitem">
+            <button type="button" class="tela-trigger" data-index="0" aria-label="Ampliar: Simulado CNH do jeito da prova">
+              <img src="imagens/01_simulado_cnh.jpg" alt="Tela inicial do Na Reta com simulado completo, por tema, só os erros, placas e data da prova" width="540" height="960" loading="lazy" />
+            </button>
+            <figcaption>
+              <strong>Simulado completo</strong>
+              <span>30 questões, cronômetro real e retomada automática</span>
+            </figcaption>
+          </figure>
+
+          <figure class="tela-card" role="listitem">
+            <button type="button" class="tela-trigger" data-index="1" aria-label="Ampliar: Questões com explicação oficial">
+              <img src="imagens/02_questao_explicacao.jpg" alt="Tela de questão do simulado com placa e explicação oficial" width="540" height="960" loading="lazy" />
+            </button>
+            <figcaption>
+              <strong>Explicação em cada questão</strong>
+              <span>Comentário oficial do Banco Nacional e revisão dos erros</span>
+            </figcaption>
+          </figure>
+
+          <figure class="tela-card" role="listitem">
+            <button type="button" class="tela-trigger" data-index="2" aria-label="Ampliar: Catálogo de 88 placas de trânsito">
+              <img src="imagens/03_placas_transito.jpg" alt="Grade de placas de trânsito com filtro e modo esconder nomes" width="540" height="960" loading="lazy" />
+            </button>
+            <figcaption>
+              <strong>88 placas em alta nitidez</strong>
+              <span>Filtro por categoria e modo "Esconder nomes" para treinar</span>
+            </figcaption>
+          </figure>
+
+          <figure class="tela-card" role="listitem">
+            <button type="button" class="tela-trigger" data-index="3" aria-label="Ampliar: Cenas Como funciona na rua">
+              <img src="imagens/04_como_funciona.jpg" alt="Detalhe da placa com cena vista de cima explicando como funciona na rua" width="540" height="960" loading="lazy" />
+            </button>
+            <figcaption>
+              <strong>22 cenas "Como funciona"</strong>
+              <span>Vista de cima para entender a regra na prática da rua</span>
+            </figcaption>
+          </figure>
+
+          <figure class="tela-card" role="listitem">
+            <button type="button" class="tela-trigger" data-index="4" aria-label="Ampliar: Guia da prova prática com animações">
+              <img src="imagens/05_prova_pratica.jpg" alt="Animação interativa de saída em ladeira com pedais e passo a passo" width="540" height="960" loading="lazy" />
+            </button>
+            <figcaption>
+              <strong>Guia da prova prática</strong>
+              <span>Baliza, ladeira, vaga 90° de ré, conversão e tabela de faltas</span>
+            </figcaption>
+          </figure>
+
+          <figure class="tela-card" role="listitem">
+            <button type="button" class="tela-trigger" data-index="5" aria-label="Ampliar: Aba Evolução com gráfico de simulados">
+              <img src="imagens/06_evolucao.jpg" alt="Tela de evolução mostrando gráfico dos últimos simulados e acerto por módulo" width="540" height="960" loading="lazy" />
+            </button>
+            <figcaption>
+              <strong>Sua evolução real</strong>
+              <span>Gráfico com a linha dos 20 acertos e desempenho por módulo</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recursos -->
+    <section id="recursos" class="secao secao-clara">
+      <div class="container">
+        <div class="cabecalho-secao">
+          <p class="rotulo-secao">TUDO O QUE VOCÊ PRECISA</p>
+          <h2>Feito para quem quer passar de primeira</h2>
+        </div>
+
+        <div class="recursos-lista">
+          <article class="recurso">
+            <div class="recurso-icone" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <h3>Formato oficial da Resolução Contran nº 1.020/2025</h3>
+              <p>30 questões proporcionais aos 4 módulos, mínimo de 20 acertos e 60 minutos de prova — incluindo a opção de <strong>120 minutos (tempo dobrado)</strong> prevista em lei para dislexia, TDAH ou TEA.</p>
+            </div>
+          </article>
+
+          <article class="recurso">
+            <div class="recurso-icone" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+            </div>
+            <div>
+              <h3>Modo "Só os erros" inteligente</h3>
+              <p>Toda questão que você errar entra automaticamente na fila de revisão e só sai depois de <strong>2 acertos seguidos</strong> — focando exatamente onde você mais precisa melhorar.</p>
+            </div>
+          </article>
+
+          <article class="recurso">
+            <div class="recurso-icone" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/></svg>
+            </div>
+            <div>
+              <h3>88 placas desenhadas + mini-teste por placa</h3>
+              <p>Regulamentação, Advertência e Indicação com significado claro, dicas "Na prova", 22 cenas vistas de cima e teste prático direto na tela de cada placa.</p>
+            </div>
+          </article>
+
+          <article class="recurso">
+            <div class="recurso-icone" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </div>
+            <div>
+              <h3>16 lições curtas e Guia da Prova Prática</h3>
+              <p>Aulas objetivas pelos 4 módulos teóricos com mini-teste no fim, mais 4 animações passo a passo (baliza, saída em ladeira, vaga 90° de ré e conversão à esquerda) e tabela de faltas.</p>
+            </div>
+          </article>
+
+          <article class="recurso">
+            <div class="recurso-icone" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+            <div>
+              <h3>Data da prova e lembretes locais</h3>
+              <p>Marque o dia da sua prova e escolha exatamente quais avisos quer receber (30, 15, 7, 1 dia antes, semanal ou no dia). Funciona sem internet e sobrevive ao reiniciar o aparelho.</p>
+            </div>
+          </article>
+
+          <article class="recurso">
+            <div class="recurso-icone" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            </div>
+            <div>
+              <h3>Acompanhamento completo de evolução</h3>
+              <p>Veja quantos simulados já entregou, quantas questões do banco já conheceu, dias de estudo, gráfico com a linha dos 20 acertos e qual módulo merece atenção agora.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Como instalar no Android -->
+    <section id="instalar" class="secao">
+      <div class="container container-estreito">
+        <div class="cabecalho-secao">
+          <p class="rotulo-secao">PASSO A PASSO SIMPLES</p>
+          <h2>Como instalar o APK no Android</h2>
+          <p class="apoio-secao">Compatível com qualquer celular <strong>Android 8.0 ou superior</strong>. Leva menos de 1 minuto.</p>
+        </div>
+
+        <ol class="passos-instalar">
+          <li>
+            <span class="passo-num">1</span>
+            <div>
+              <strong>Baixe o arquivo oficial</strong>
+              <p>Toque no botão <strong>Baixar APK oficial</strong> no topo desta página ou acesse a seção de <a href="https://github.com/jonasmartinsilvina-netizen/nareta-cnh/releases/latest" target="_blank" rel="noopener">Releases no GitHub</a>.</p>
+            </div>
+          </li>
+          <li>
+            <span class="passo-num">2</span>
+            <div>
+              <strong>Abra o arquivo baixado</strong>
+              <p>Toque em <code>NaReta-v0.4.apk</code> na barra de notificações ou na pasta <em>Downloads</em> do seu celular.</p>
+            </div>
+          </li>
+          <li>
+            <span class="passo-num">3</span>
+            <div>
+              <strong>Permita a instalação pelo navegador</strong>
+              <p>Se o Android pedir permissão para <em>"Instalar apps desconhecidos"</em> (Chrome, Samsung Internet, etc.), ative a chave e volte uma tela.</p>
+            </div>
+          </li>
+          <li>
+            <span class="passo-num">4</span>
+            <div>
+              <strong>Instale e comece a estudar</strong>
+              <p>Toque em <strong>Instalar</strong>. Não precisa criar conta nem fazer login — escolha seu estado e já pode abrir o primeiro simulado.</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="faixa-aviso" role="note">
+          <span class="aviso-losango" aria-hidden="true"></span>
+          <div class="aviso-conteudo">
+            <p class="aviso-rotulo">SOBRE O AVISO DO GOOGLE PLAY PROTECT</p>
+            <p>
+              Como este APK é baixado direto do GitHub (fora da Play Store), o Android pode mostrar o aviso padrão de aplicativo novo.
+              Para sua segurança, o <strong>Na Reta nem sequer solicita a permissão de <code>INTERNET</code></strong> — ele não consegue enviar nenhum dado para fora do aparelho.
+            </p>
+          </div>
+        </div>
+
+        <div class="caixa-verificacao">
+          <div class="verificacao-topo">
+            <span class="rotulo-secao">VERIFICAÇÃO SHA-256 DO APK (v0.4)</span>
+            <button type="button" id="btn-copiar-sha" class="btn-copiar">Copiar hash</button>
+          </div>
+          <code id="sha256-texto" class="hash-codigo">acfecd761e419587d632641d8c251a1a4819684956c0f897845e3e6bccef8db0</code>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacidade e Feedback -->
+    <section id="privacidade" class="secao secao-clara">
+      <div class="container container-estreito">
+        <div class="cabecalho-secao">
+          <p class="rotulo-secao">TRANSPARÊNCIA TOTAL</p>
+          <h2>Privacidade e aviso legal</h2>
+        </div>
+
+        <div class="bloco-texto-legal">
+          <p>
+            <strong>Privacidade:</strong> O <strong>Na Reta: Simulado CNH</strong> não coleta, não envia e não compartilha dados pessoais.
+            O app não tem cadastro, não exibe anúncios e não usa a internet. Suas respostas, simulados e lembretes ficam somente no seu celular.
+            <a href="https://jonasmartinsilvina-netizen.github.io/nareta-privacidade/" target="_blank" rel="noopener">Leia a Política de Privacidade completa →</a>
+          </p>
+
+          <hr class="divisoria" />
+
+          <p><strong>Fontes públicas oficiais:</strong></p>
+          <ul class="lista-fontes">
+            <li>Questões extraídas do <strong>Banco Nacional de Questões (versão 1.0)</strong>, disponibilizado pela Secretaria Nacional de Trânsito (Senatran) conforme a <a href="https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10202025.pdf" target="_blank" rel="noopener">Resolução Contran nº 1.020/2025</a>.</li>
+            <li>Desenhos das 88 placas baseados no <a href="https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/manuais-brasileiros-de-sinalizacao-de-transito" target="_blank" rel="noopener">Manual Brasileiro de Sinalização de Trânsito (Contran)</a>.</li>
+            <li><strong>Aviso legal:</strong> Este aplicativo não é oficial e não representa o Detran, a Senatran, o Ministério dos Transportes nem qualquer órgão do governo. Confirme sempre as regras no Detran do seu estado.</li>
+          </ul>
+        </div>
+
+        <div class="cta-final">
+          <div>
+            <h3>Encontrou algum erro ou tem uma sugestão?</h3>
+            <p>Seu feedback ajuda a melhorar o app para quem está tirando a CNH no Brasil todo.</p>
+          </div>
+          <div class="cta-final-botoes">
+            <a id="footer-download-btn" class="btn-azul" href="https://github.com/jonasmartinsilvina-netizen/nareta-cnh/releases/download/v0.4/NaReta-v0.4.apk">Baixar APK</a>
+            <a class="btn-contorno" href="https://github.com/jonasmartinsilvina-netizen/nareta-cnh/issues/new/choose" target="_blank" rel="noopener">Enviar feedback</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape-inner">
+      <p>© 2026 Na Reta: Simulado CNH · Todos os direitos reservados (uso pessoal gratuito).</p>
+      <div class="rodape-links">
+        <a href="https://github.com/jonasmartinsilvina-netizen/nareta-cnh" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://github.com/jonasmartinsilvina-netizen/nareta-cnh/releases" target="_blank" rel="noopener">Releases</a>
+        <a href="https://jonasmartinsilvina-netizen.github.io/nareta-privacidade/" target="_blank" rel="noopener">Privacidade</a>
+        <a href="https://github.com/jonasmartinsilvina-netizen/nareta-cnh/blob/main/LICENSE" target="_blank" rel="noopener">Licença</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox para ampliar capturas -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Visualizador de tela do aplicativo" hidden>
+    <button type="button" id="lb-fechar" class="lb-btn lb-fechar" aria-label="Fechar visualização">&times;</button>
+    <button type="button" id="lb-ant" class="lb-btn lb-nav lb-ant" aria-label="Tela anterior">&#8249;</button>
+    <div class="lb-conteudo">
+      <img id="lb-img" src="" alt="" />
+      <p id="lb-legenda" class="lb-legenda"></p>
+    </div>
+    <button type="button" id="lb-prox" class="lb-btn lb-nav lb-prox" aria-label="Próxima tela">&#8250;</button>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
